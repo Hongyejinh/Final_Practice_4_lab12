@@ -49,7 +49,7 @@ int main()
     ss << s;
     parsingStudentUni(ss);
     std::cout << ss.str(); 
-    //stringstream 내부 버퍼에 저장된 문자열을 가져오거나, 새로운 문자열로 바꿀 때 사용
+    //str->stringstream 내부 버퍼에 저장된 문자열을 가져오거나, 새로운 문자열로 바꿀 때 사용
     //ss는 문자열 스트림이기 때문에 파일읽지X
     //단순히 내가 넣어 준 문자열을 저장, "studentUniData.txt"
     std::fstream fs{"studentUniData.txt"};
@@ -63,6 +63,16 @@ int main()
     return 0;
 
 }
+
+//결과값
+
+//Lee (2649059): 090 (A)
+// Major: Engineering
+// Lee (2345678): 090 (A)
+// Major: Communication
+// studentUniData.txtstudentUniData.txt (1234567): 000 (F) -> ss가 받은 s를 이름으로 인식..?
+// Major: No major yet
+
 // stringstream 객체를 선언합니다. 
 // string 객체를 선언, 4. 클래스3io.txt의 값으로 초기화합니다. 
 // stringstream 객체에 string 객체를 써줍니다. 
