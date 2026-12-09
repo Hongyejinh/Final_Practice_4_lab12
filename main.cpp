@@ -44,11 +44,16 @@ int main()
     std::cout << s2;
 
     std::stringstream ss;
-    std::string s{"studentUniData.txt"};
+    std::string s{"Hong\n2649058 100 A\n"};
 
     ss << s;
     parsingStudentUni(ss);
     std::cout << ss.str(); 
+    //Hong
+    // 2649058 100 A
+    // Hong (2649058): 100 (A)
+    // Major: A
+    
     //str->stringstream 내부 버퍼에 저장된 문자열을 가져오거나, 새로운 문자열로 바꿀 때 사용
     //ss는 문자열 스트림이기 때문에 파일읽지X
     //단순히 내가 넣어 준 문자열을 저장, "studentUniData.txt"
